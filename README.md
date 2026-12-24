@@ -1,7 +1,7 @@
 # books-api
 basic REST API, built with FASTAPI
 # Books API
-A basic REST API, built with FastAPI while following COURSE NAME.
+A basic REST API
 It stores a list of books in memory and lets you:
 - get all books, or filter them by category or author
 - get one book by its title
